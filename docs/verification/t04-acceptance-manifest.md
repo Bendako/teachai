@@ -1,7 +1,7 @@
 # TeachAI T04 — Acceptance Manifest
 
 Date: 2026-09-01 (Asia/Jerusalem)
-Issue: [#5 — Enforce Workspace isolation through one Learner tracer flow](https://github.com/Bendako/teachai/issues/5)
+Issue: [#5 — Enforce Workspace isolation through one Learner tracer flow](https://github.com/btdlabs/teachai/issues/5)
 Planning reference: `T04`
 Branch: `work/t04-workspace-isolation`
 Base: `f213d1808884579b1cd4774c3687fcd831219623`
