@@ -3,7 +3,7 @@
 - **Status:** Approved
 - **Date:** 2026-08-30
 - **Approved by user:** 2026-08-30
-- **Repository:** `Bendako/teachai`
+- **Repository:** `btdlabs/teachai`
 - **Related task:** `OTSK-20260830-C2F176`
 - **Decision:** TeachAI v2 supports teachers across subjects; the initial market is independent teachers and small teaching businesses.
 

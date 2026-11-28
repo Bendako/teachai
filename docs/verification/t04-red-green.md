@@ -3,7 +3,7 @@
 Date: 2026-08-31 (Asia/Jerusalem)
 Branch: `work/t04-workspace-isolation`
 Base: `f213d1808884579b1cd4774c3687fcd831219623`
-Issue: https://github.com/Bendako/teachai/issues/5
+Issue: https://github.com/btdlabs/teachai/issues/5
 
 ## Authority boundary
 
